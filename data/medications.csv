@@ -1,0 +1,21 @@
+medication_id,medication_name,drug_class,unit_cost,requires_prior_auth
+M001,Metformin,Oral Antidiabetic,$12.00,False
+M002,Lisinopril,ACE Inhibitor,$8.00,False
+M003,Atorvastatin,Statin,$15.00,True
+M004,Amlodipine,Calcium Channel Blocker,$10.00,False
+M005,Metoprolol,Beta Blocker,$9.00,True
+M006,Omeprazole,PPI,$14.00,True
+M007,Donepezil,Cholinesterase Inhibitor,$45.00,False
+M008,Sertraline,SSRI,$18.00,False
+M009,Furosemide,Loop Diuretic,$7.00,False
+M010,Levothyroxine,Thyroid Hormone,$11.00,False
+M011,Warfarin,Anticoagulant,$22.00,False
+M012,Gabapentin,Anticonvulsant,$16.00,True
+M013,Albuterol,Bronchodilator,$35.00,False
+M014,Insulin Glargine,Insulin,$85.00,False
+M015,Memantine,NMDA Antagonist,$55.00,True
+M016,Clopidogrel,Antiplatelet,$28.00,True
+M017,Pantoprazole,PPI,$13.00,False
+M018,Losartan,ARB,$12.00,False
+M019,Carvedilol,Beta Blocker,$11.00,True
+M020,Aspirin,Antiplatelet,$4.00,True

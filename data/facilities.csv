@@ -1,0 +1,19 @@
+facility_id,facility_name,city,state,zip_code,phone,beds,license_number
+F001,Sunrise Senior Living,Tampa,FL,33101,(362) 225-5506,61,ALF-FL-39256
+F002,Palm Garden of Tampa,Tampa,FL,33602,(682) 304-9935,41,ALF-FL-87397
+F003,Bayshore Manor,Tampa,FL,32801,(321) 230-2535,57,ALF-FL-40495
+F004,Westchase Memory Care,Tampa,FL,32802,(613) 227-4257,113,ALF-FL-81426
+F005,Brandon Senior Living,Tampa,FL,32801,(417) 659-5557,30,ALF-FL-30926
+F006,Hyde Park ALF,Tampa,FL,33101,(521) 548-5552,49,ALF-FL-38221
+F007,Citrus Park Senior Care,Tampa,FL,33102,(477) 304-2519,78,ALF-FL-22676
+F008,Orlando Health ALF,Orlando,FL,33603,(738) 552-5333,35,ALF-FL-70217
+F009,Lakeside Assisted Living,Orlando,FL,32802,(368) 587-2291,100,ALF-FL-48427
+F010,Winter Park Senior Center,Orlando,FL,33102,(626) 833-6925,103,ALF-FL-35203
+F011,Kissimmee Care Home,Orlando,FL,33101,(340) 246-4733,67,ALF-FL-20458
+F012,Lake Nona ALF,Orlando,FL,33102,(424) 303-7227,65,ALF-FL-69429
+F013,Miami Gardens ALF,Miami,FL,33101,(732) 573-3664,77,ALF-FL-56566
+F014,Brickell Senior Residence,Miami,FL,33602,(648) 473-2169,107,ALF-FL-93227
+F015,Coral Gables Care Center,Miami,FL,33602,(578) 946-5010,50,ALF-FL-70589
+F016,Aventura Senior Living,Miami,FL,32801,(443) 855-4598,117,ALF-FL-52504
+F017,Hialeah Care Center,Miami,FL,33102,(698) 994-1916,59,ALF-FL-14207
+F018,Doral Senior Residence,Miami,FL,33102,(466) 610-5386,38,ALF-FL-37653

@@ -1,0 +1,301 @@
+patient_id,first_name,last_name,dob,age,gender,facility_id,pcp_doctor_id,primary_diagnosis,admission_date,insurance,allergies
+P0001,Pedro,Davis,1966-04-13,57,F,F001,D028,Chronic Kidney Disease,2023-04-06,Medicare Advantage,Aspirin
+P0002,Jessica,Anderson,1977-08-19,46,F,F016,D038,Atrial Fibrillation,2022-07-18,Medicare Advantage,Sulfa
+P0003,Linda,Harris,1950-09-07,73,M,F018,D037,Atrial Fibrillation,2020-09-01,Dual Eligible,NKDA
+P0004,William,Harris,1947-03-09,76,F,F017,D006,Heart Failure,2022-12-10,Dual Eligible,Sulfa
+P0005,Susan,Davis,1947-06-01,76,F,F005,D015,COPD,2021-09-11,Medicare,NKDA
+P0006,David,Johnson,1941-05-10,82,M,F018,D040,Anxiety,2021-08-21,Medicaid,NKDA
+P0007,James,Martin,1939-03-16,84,F,F015,D026,Depression,2022-09-07,Private,Sulfa
+P0008,David,Taylor,1934-08-11,89,M,F015,D017,Type 2 Diabetes,2022-03-31,Private,NKDA
+P0009,Michael,Jones,1934-10-23,89,F,F002,D034,Type 2 Diabetes,2021-05-23,Medicare,Codeine
+P0010,Carlos,Wilson,1950-04-01,73,F,F018,D039,Depression,2021-08-31,Dual Eligible,Aspirin
+P0011,Sofia,Harris,1935-05-28,88,M,F016,D023,Alzheimer's,2021-03-08,Medicare Advantage,NKDA
+P0012,Barbara,Garcia,1944-02-03,79,M,F010,D007,COPD,2020-01-06,Private,Aspirin
+P0013,Susan,Johnson,1972-02-28,51,M,F009,D037,Heart Failure,2021-08-02,Private,NKDA
+P0014,David,Perez,1950-12-10,73,M,F008,D023,Osteoporosis,2020-08-23,Dual Eligible,Penicillin
+P0015,Michael,Williams,1953-10-31,70,M,F018,D022,COPD,2021-09-21,Dual Eligible,NKDA
+P0016,Linda,Thomas,1969-05-26,54,F,F011,D027,Hypothyroidism,2022-04-04,Medicare Advantage,Codeine
+P0017,Robert,Lee,1969-04-10,54,M,F017,D021,Osteoporosis,2021-10-22,Dual Eligible,Sulfa
+P0018,Barbara,Thompson,1938-03-12,85,M,F009,D001,Chronic Kidney Disease,2021-07-05,Dual Eligible,NKDA
+P0019,Carlos,Perez,1972-03-18,51,F,F015,D017,Heart Failure,2021-01-06,Dual Eligible,Aspirin
+P0020,Karen,Gonzalez,1938-03-09,85,F,F004,D032,Atrial Fibrillation,2021-10-19,Medicare,NKDA
+P0021,Sarah,White,1959-08-04,64,F,F010,D008,Heart Failure,2022-03-31,Dual Eligible,NKDA
+P0022,Richard,Rodriguez,1937-11-25,86,F,F002,D029,Type 2 Diabetes,2022-04-07,Dual Eligible,NKDA
+P0023,Thomas,Anderson,1978-09-05,45,M,F009,D001,Alzheimer's,2022-11-27,Medicare Advantage,Codeine
+P0024,Maria,Martinez,1969-08-28,54,F,F014,D038,Anxiety,2020-09-25,Medicare Advantage,Aspirin
+P0025,Linda,Smith,1973-06-27,50,M,F005,D036,Hypothyroidism,2020-11-20,Medicare Advantage,Codeine
+P0026,Sarah,Williams,1979-07-19,44,M,F009,D001,Type 2 Diabetes,2022-08-03,Medicare,NKDA
+P0027,Pedro,Hernandez,1974-09-17,49,F,F012,D003,Osteoporosis,2022-09-15,Private,Penicillin
+P0028,Michael,Wilson,1979-06-16,44,M,F016,D028,Parkinson's,2022-11-06,Medicaid,NKDA
+P0029,Sarah,Lopez,1954-10-14,69,F,F015,D014,Hypertension,2021-08-02,Medicare Advantage,NKDA
+P0030,Michael,Thomas,1973-12-05,50,F,F015,D027,Atrial Fibrillation,2021-11-11,Dual Eligible,NKDA
+P0031,Thomas,Lopez,1963-11-04,60,M,F016,D038,Hypothyroidism,2021-05-04,Dual Eligible,Aspirin
+P0032,Maria,Lopez,1966-11-08,57,F,F007,D021,Hypothyroidism,2022-02-19,Private,NKDA
+P0033,Karen,Johnson,1943-08-25,80,M,F016,D040,Anxiety,2021-11-10,Medicare,NKDA
+P0034,Carlos,Thomas,1938-12-12,85,M,F013,D033,Hypothyroidism,2020-10-22,Private,NKDA
+P0035,Robert,Taylor,1943-11-07,80,F,F002,D034,Atrial Fibrillation,2022-03-25,Medicare,NKDA
+P0036,Joseph,Lopez,1977-11-15,46,F,F008,D013,Anxiety,2020-03-14,Dual Eligible,NKDA
+P0037,Barbara,Harris,1955-10-13,68,M,F013,D009,Osteoporosis,2020-07-20,Medicare,Aspirin
+P0038,James,Johnson,1956-11-12,67,F,F012,D003,Hypertension,2021-08-23,Medicare Advantage,Sulfa
+P0039,Barbara,Moore,1943-01-23,80,F,F015,D026,Parkinson's,2021-01-03,Medicaid,Penicillin
+P0040,Sofia,Thompson,1964-04-27,59,M,F006,D001,Depression,2023-04-09,Medicaid,Penicillin
+P0041,Thomas,Rodriguez,1952-10-14,71,M,F018,D039,Depression,2021-08-12,Dual Eligible,Penicillin
+P0042,Jessica,Martin,1969-08-18,54,F,F010,D007,Chronic Kidney Disease,2022-05-18,Medicare Advantage,Aspirin
+P0043,Joseph,Taylor,1947-11-15,76,M,F013,D019,Alzheimer's,2022-02-20,Dual Eligible,Sulfa
+P0044,James,Thompson,1956-06-27,67,F,F010,D012,Heart Failure,2020-01-17,Dual Eligible,NKDA
+P0045,Sofia,Harris,1934-05-27,89,F,F015,D031,Heart Failure,2021-04-16,Dual Eligible,NKDA
+P0046,Luis,Martinez,1949-08-25,74,F,F017,D016,Chronic Kidney Disease,2020-10-07,Medicare,NKDA
+P0047,Susan,Thomas,1933-07-15,90,M,F008,D023,Parkinson's,2022-01-17,Medicaid,NKDA
+P0048,Carmen,Anderson,1959-04-24,64,M,F012,D031,Alzheimer's,2020-09-27,Dual Eligible,Sulfa
+P0049,David,Taylor,1944-10-05,79,F,F004,D031,Hypothyroidism,2021-11-24,Medicare,Aspirin
+P0050,Barbara,Thompson,1942-08-18,81,F,F011,D010,Anxiety,2022-01-19,Medicare,NKDA
+P0051,David,Jackson,1931-04-02,92,M,F014,D037,Depression,2022-01-24,Medicare Advantage,Codeine
+P0052,Linda,Thompson,1963-04-30,60,M,F018,D039,Depression,2020-02-21,Dual Eligible,Codeine
+P0053,Luis,Williams,1949-11-10,74,F,F007,D030,Hypothyroidism,2021-09-10,Private,NKDA
+P0054,Maria,Hernandez,1934-01-25,89,F,F011,D020,Type 2 Diabetes,2020-07-18,Medicaid,Codeine
+P0055,Thomas,Gonzalez,1964-11-13,59,F,F008,D002,Parkinson's,2020-11-12,Private,NKDA
+P0056,Sofia,Anderson,1973-11-25,50,F,F016,D011,Hypertension,2022-01-28,Medicaid,Aspirin
+P0057,Jessica,Brown,1951-03-08,72,F,F011,D038,Anxiety,2022-01-04,Medicare,Aspirin
+P0058,Linda,Thomas,1947-01-11,77,M,F014,D024,Chronic Kidney Disease,2021-03-10,Dual Eligible,NKDA
+P0059,Barbara,Jones,1959-12-03,64,M,F001,D006,Type 2 Diabetes,2023-02-09,Medicaid,Codeine
+P0060,Richard,Jones,1950-11-26,73,M,F001,D028,Heart Failure,2020-10-23,Medicaid,Codeine
+P0061,Linda,Thompson,1945-08-27,78,M,F013,D019,COPD,2020-01-31,Medicare Advantage,NKDA
+P0062,James,Garcia,1959-01-18,64,F,F016,D022,Hypertension,2020-09-16,Private,Codeine
+P0063,Karen,Thomas,1935-09-14,88,F,F013,D003,Anxiety,2020-08-11,Private,Codeine
+P0064,Carmen,Thompson,1933-11-21,90,F,F008,D002,Depression,2020-03-04,Medicare,Aspirin
+P0065,Elena,Brown,1968-03-30,55,F,F013,D024,Hypothyroidism,2022-06-27,Medicare,NKDA
+P0066,Robert,Jones,1943-04-23,80,F,F011,D035,Parkinson's,2023-04-13,Dual Eligible,NKDA
+P0067,Sofia,Moore,1964-03-04,59,F,F016,D023,Depression,2022-11-01,Dual Eligible,Aspirin
+P0068,Luis,Perez,1940-04-07,83,M,F003,D013,Osteoporosis,2022-07-13,Medicaid,Aspirin
+P0069,Joseph,Anderson,1970-09-08,53,M,F013,D022,Atrial Fibrillation,2022-05-24,Medicare Advantage,NKDA
+P0070,Michael,Thompson,1963-08-01,60,F,F007,D030,Type 2 Diabetes,2020-07-05,Medicare,NKDA
+P0071,Carmen,Harris,1938-08-31,85,F,F012,D035,COPD,2023-02-13,Medicare,Codeine
+P0072,Sarah,Gonzalez,1940-12-19,83,F,F011,D035,Hypothyroidism,2020-04-15,Medicare Advantage,Codeine
+P0073,Linda,Martin,1961-07-19,62,M,F012,D031,COPD,2022-09-14,Medicaid,NKDA
+P0074,Ana,Gonzalez,1961-05-30,62,M,F008,D001,Heart Failure,2023-03-21,Medicaid,NKDA
+P0075,James,Lee,1979-12-13,44,F,F005,D021,Hypertension,2021-01-04,Medicare Advantage,NKDA
+P0076,Jessica,Smith,1960-06-27,63,M,F005,D021,COPD,2023-03-05,Private,NKDA
+P0077,Robert,Harris,1932-10-01,91,M,F002,D004,Osteoporosis,2022-05-09,Private,Sulfa
+P0078,Susan,Harris,1963-03-14,60,F,F009,D004,Parkinson's,2020-06-22,Medicare,Penicillin
+P0079,Elena,Williams,1934-06-19,89,F,F009,D004,Depression,2022-05-18,Private,Codeine
+P0080,David,Martinez,1967-02-27,56,M,F017,D021,Atrial Fibrillation,2022-05-30,Medicare,Sulfa
+P0081,Carlos,Thompson,1973-08-28,50,F,F012,D036,Hypertension,2021-03-27,Private,Codeine
+P0082,William,Hernandez,1930-09-09,93,M,F003,D013,COPD,2021-06-07,Medicare Advantage,Sulfa
+P0083,Karen,Harris,1930-09-11,93,F,F017,D005,COPD,2020-09-21,Private,Codeine
+P0084,Carlos,Jackson,1950-08-24,73,F,F008,D023,Type 2 Diabetes,2022-03-24,Medicare,Aspirin
+P0085,Robert,Lopez,1971-04-01,52,F,F012,D002,Parkinson's,2022-04-08,Private,Sulfa
+P0086,James,Lopez,1966-05-04,57,M,F007,D006,Parkinson's,2022-07-31,Medicare Advantage,NKDA
+P0087,Barbara,Anderson,1939-07-01,84,F,F016,D028,Anxiety,2020-06-10,Private,NKDA
+P0088,Barbara,Lopez,1960-06-17,63,M,F006,D016,Type 2 Diabetes,2022-11-11,Medicare,Codeine
+P0089,Jessica,Harris,1961-05-06,62,M,F004,D005,Alzheimer's,2020-07-29,Medicaid,Sulfa
+P0090,Sofia,Jones,1945-07-26,78,M,F010,D009,COPD,2022-10-08,Private,NKDA
+P0091,Elena,Martin,1970-04-10,53,F,F015,D027,Chronic Kidney Disease,2021-10-09,Medicaid,Aspirin
+P0092,Thomas,Perez,1972-01-26,51,F,F004,D002,Heart Failure,2020-04-25,Medicare Advantage,Codeine
+P0093,Thomas,Thomas,1957-11-06,66,M,F003,D013,Hypertension,2022-01-25,Medicare Advantage,NKDA
+P0094,Joseph,Thomas,1975-06-29,48,M,F011,D010,Depression,2023-03-16,Medicaid,Sulfa
+P0095,Michael,Johnson,1974-12-24,49,F,F017,D021,Type 2 Diabetes,2021-12-04,Medicare,Codeine
+P0096,Maria,Davis,1945-06-25,78,F,F016,D040,Depression,2022-12-09,Dual Eligible,Codeine
+P0097,Jessica,Hernandez,1962-08-25,61,F,F012,D003,Osteoporosis,2021-11-23,Dual Eligible,NKDA
+P0098,Richard,Brown,1935-11-30,88,F,F012,D031,Heart Failure,2021-05-31,Dual Eligible,NKDA
+P0099,Robert,Martin,1959-11-28,64,M,F001,D022,Atrial Fibrillation,2021-09-27,Private,Penicillin
+P0100,Ana,Wilson,1957-10-10,66,F,F004,D002,COPD,2022-12-14,Medicare,NKDA
+P0101,Jessica,Smith,1975-08-15,48,F,F017,D018,Heart Failure,2021-01-04,Medicaid,Sulfa
+P0102,Barbara,Jones,1947-03-24,76,M,F012,D035,Type 2 Diabetes,2021-08-28,Medicare,Codeine
+P0103,Maria,Thompson,1977-03-28,46,F,F008,D020,Parkinson's,2020-09-25,Dual Eligible,Aspirin
+P0104,Patricia,White,1944-07-22,79,M,F005,D015,Hypothyroidism,2022-06-15,Medicare,Aspirin
+P0105,Thomas,Lee,1951-04-24,72,F,F008,D013,Hypothyroidism,2022-07-08,Medicaid,Codeine
+P0106,Karen,Martinez,1957-10-06,66,F,F010,D009,Chronic Kidney Disease,2023-03-14,Private,Aspirin
+P0107,Carlos,Moore,1964-04-05,59,F,F006,D016,COPD,2021-02-12,Dual Eligible,Penicillin
+P0108,Luis,Taylor,1934-09-06,89,F,F002,D029,Anxiety,2020-07-29,Dual Eligible,NKDA
+P0109,Robert,Garcia,1955-07-29,68,F,F014,D010,Depression,2022-11-17,Medicaid,NKDA
+P0110,Barbara,Thomas,1938-03-25,85,F,F009,D019,Hypertension,2022-04-29,Medicare,Aspirin
+P0111,Barbara,Wilson,1963-07-20,60,M,F007,D033,Atrial Fibrillation,2021-04-04,Medicare,Sulfa
+P0112,Michael,Jones,1960-01-30,63,M,F013,D003,Heart Failure,2022-08-25,Medicaid,NKDA
+P0113,Sofia,Smith,1970-03-31,53,M,F012,D035,Hypertension,2021-06-08,Medicaid,NKDA
+P0114,Carmen,Lee,1979-03-28,44,F,F005,D015,Type 2 Diabetes,2021-08-13,Medicaid,Sulfa
+P0115,Barbara,Anderson,1934-04-14,89,F,F008,D001,Type 2 Diabetes,2020-08-15,Private,Codeine
+P0116,Miguel,Davis,1976-03-27,47,M,F001,D006,Heart Failure,2022-05-29,Medicare,Codeine
+P0117,Miguel,Anderson,1951-08-01,72,M,F004,D031,Chronic Kidney Disease,2020-06-24,Dual Eligible,Sulfa
+P0118,Ana,Moore,1977-03-12,46,M,F006,D001,Osteoporosis,2022-08-20,Medicare,NKDA
+P0119,David,Harris,1963-06-29,60,M,F012,D035,Atrial Fibrillation,2020-05-18,Medicare Advantage,Penicillin
+P0120,Michael,Johnson,1959-10-31,64,F,F012,D002,Anxiety,2021-11-24,Medicaid,NKDA
+P0121,Pedro,Taylor,1971-09-07,52,M,F005,D036,COPD,2020-05-09,Private,NKDA
+P0122,Maria,Martinez,1948-02-01,75,M,F009,D008,Atrial Fibrillation,2021-09-27,Dual Eligible,Aspirin
+P0123,David,Johnson,1972-06-21,51,M,F015,D027,Heart Failure,2022-01-01,Medicare,NKDA
+P0124,David,Brown,1959-10-12,64,F,F003,D033,Osteoporosis,2022-03-30,Private,Aspirin
+P0125,Karen,White,1946-10-05,77,F,F012,D031,Atrial Fibrillation,2022-11-29,Medicare Advantage,NKDA
+P0126,Robert,Anderson,1968-02-01,55,M,F001,D015,Anxiety,2021-08-24,Medicare Advantage,NKDA
+P0127,Elena,Hernandez,1959-06-03,64,F,F009,D001,Depression,2022-05-22,Medicaid,NKDA
+P0128,Thomas,Johnson,1961-07-16,62,F,F005,D021,Parkinson's,2022-06-09,Medicare Advantage,NKDA
+P0129,Elena,Perez,1936-09-24,87,F,F011,D008,Atrial Fibrillation,2022-11-16,Medicaid,NKDA
+P0130,Maria,Jones,1969-04-24,54,M,F007,D021,Alzheimer's,2022-01-20,Medicare Advantage,Aspirin
+P0131,Sofia,Jones,1932-11-27,91,F,F002,D034,Atrial Fibrillation,2022-01-31,Private,NKDA
+P0132,Carlos,Gonzalez,1942-05-09,81,F,F007,D006,Atrial Fibrillation,2021-07-24,Medicaid,NKDA
+P0133,Karen,Moore,1946-09-10,77,F,F009,D001,Anxiety,2020-08-29,Medicare Advantage,NKDA
+P0134,William,Lee,1970-01-14,54,F,F007,D030,Hypothyroidism,2022-10-02,Medicaid,NKDA
+P0135,Thomas,Garcia,1936-08-23,87,F,F015,D017,Type 2 Diabetes,2021-10-16,Medicare Advantage,NKDA
+P0136,Ana,Hernandez,1979-05-06,44,F,F003,D013,COPD,2020-12-22,Medicare Advantage,Codeine
+P0137,William,Jones,1940-11-20,83,M,F004,D005,Depression,2020-02-23,Medicare Advantage,Codeine
+P0138,Ana,Jones,1971-12-07,52,M,F014,D036,Type 2 Diabetes,2021-09-25,Private,NKDA
+P0139,Carlos,Anderson,1972-12-10,51,F,F009,D037,Parkinson's,2020-05-31,Medicaid,Sulfa
+P0140,Thomas,Thomas,1936-08-27,87,F,F008,D023,COPD,2023-02-03,Dual Eligible,Penicillin
+P0141,Carlos,Johnson,1968-10-24,55,M,F013,D008,Anxiety,2020-11-09,Medicare Advantage,Penicillin
+P0142,Pedro,Davis,1958-12-12,65,F,F017,D006,Anxiety,2021-08-04,Medicare,Sulfa
+P0143,David,Jones,1979-06-02,44,F,F016,D022,Parkinson's,2022-12-28,Medicare,Codeine
+P0144,Miguel,Martin,1945-02-16,78,M,F016,D040,COPD,2021-11-22,Dual Eligible,NKDA
+P0145,Maria,Perez,1937-04-15,86,F,F011,D008,Chronic Kidney Disease,2021-03-07,Dual Eligible,Aspirin
+P0146,Luis,Jackson,1974-09-06,49,F,F017,D003,Chronic Kidney Disease,2021-09-10,Private,Penicillin
+P0147,Thomas,Williams,1956-09-07,67,M,F017,D018,COPD,2022-06-19,Private,Aspirin
+P0148,Richard,Lee,1948-04-21,75,M,F014,D038,Atrial Fibrillation,2021-10-15,Medicare Advantage,Aspirin
+P0149,Carlos,Jackson,1963-03-30,60,M,F010,D008,Atrial Fibrillation,2021-05-10,Private,NKDA
+P0150,Barbara,Jones,1970-05-03,53,M,F010,D012,Hypertension,2021-08-17,Private,NKDA
+P0151,Barbara,Garcia,1967-07-07,56,F,F007,D033,Parkinson's,2021-10-02,Medicaid,NKDA
+P0152,Carlos,Thomas,1974-09-14,49,F,F004,D005,Heart Failure,2022-10-15,Medicare,NKDA
+P0153,Thomas,Davis,1975-05-07,48,M,F003,D025,Parkinson's,2021-12-23,Medicare,NKDA
+P0154,Sofia,Perez,1974-05-26,49,F,F001,D030,Heart Failure,2023-01-04,Medicare,NKDA
+P0155,Michael,Rodriguez,1968-08-29,55,F,F011,D010,Osteoporosis,2022-01-19,Medicare,Aspirin
+P0156,Jessica,Jackson,1947-06-19,76,F,F012,D002,Type 2 Diabetes,2022-03-02,Dual Eligible,Aspirin
+P0157,Michael,Brown,1940-08-29,83,F,F014,D024,Atrial Fibrillation,2021-11-25,Dual Eligible,Sulfa
+P0158,Sofia,Moore,1947-11-10,76,F,F004,D005,Anxiety,2020-03-23,Medicare,NKDA
+P0159,Karen,Moore,1959-11-18,64,F,F006,D006,COPD,2022-11-21,Medicaid,Sulfa
+P0160,Patricia,Wilson,1958-07-30,65,F,F006,D026,Parkinson's,2021-11-19,Dual Eligible,NKDA
+P0161,Karen,Smith,1956-11-23,67,F,F004,D032,Atrial Fibrillation,2020-08-12,Private,Codeine
+P0162,Sofia,Taylor,1932-05-23,91,F,F008,D013,Chronic Kidney Disease,2023-03-30,Dual Eligible,Penicillin
+P0163,Patricia,Moore,1973-02-07,50,F,F017,D003,COPD,2021-05-11,Medicare,Codeine
+P0164,James,Thomas,1947-02-12,76,F,F013,D003,Osteoporosis,2020-11-06,Private,NKDA
+P0165,Carlos,Lee,1966-10-26,57,F,F016,D022,Hypothyroidism,2020-05-07,Medicaid,Codeine
+P0166,Elena,Taylor,1959-03-01,64,F,F016,D022,Atrial Fibrillation,2020-12-20,Private,Codeine
+P0167,Jessica,Thompson,1979-01-04,45,F,F018,D037,Parkinson's,2022-09-18,Medicaid,Penicillin
+P0168,Barbara,Hernandez,1956-10-12,67,F,F006,D016,Hypothyroidism,2021-02-28,Private,Sulfa
+P0169,Ana,Harris,1961-04-17,62,F,F010,D033,Heart Failure,2020-09-06,Dual Eligible,NKDA
+P0170,Jessica,Jones,1965-05-25,58,F,F001,D038,Hypertension,2021-08-12,Medicare,Sulfa
+P0171,Carmen,Taylor,1953-01-03,71,M,F012,D035,Alzheimer's,2023-01-08,Medicare Advantage,Codeine
+P0172,Linda,Lee,1942-04-26,81,M,F011,D027,Alzheimer's,2020-04-13,Dual Eligible,Penicillin
+P0173,Maria,Brown,1950-11-21,73,F,F016,D040,Atrial Fibrillation,2022-08-25,Medicare,NKDA
+P0174,Ana,Garcia,1930-06-19,93,F,F016,D022,Chronic Kidney Disease,2022-09-01,Private,NKDA
+P0175,Richard,Hernandez,1955-10-09,68,M,F009,D004,Type 2 Diabetes,2023-03-21,Medicaid,Codeine
+P0176,Sarah,Garcia,1945-09-15,78,M,F012,D002,Osteoporosis,2022-10-11,Medicaid,NKDA
+P0177,James,Hernandez,1933-05-12,90,M,F011,D027,Atrial Fibrillation,2021-08-05,Private,NKDA
+P0178,Karen,Jones,1977-01-14,46,F,F016,D038,Heart Failure,2021-01-29,Medicare,Sulfa
+P0179,Luis,Rodriguez,1971-03-04,52,M,F012,D003,Hypertension,2021-11-21,Medicare Advantage,Codeine
+P0180,Patricia,Lee,1947-05-01,76,F,F006,D036,Osteoporosis,2022-11-21,Medicare Advantage,NKDA
+P0181,Patricia,Jones,1938-07-23,85,F,F013,D024,Atrial Fibrillation,2021-05-23,Medicare,Sulfa
+P0182,Thomas,Rodriguez,1951-02-17,72,F,F008,D019,Heart Failure,2023-04-07,Dual Eligible,NKDA
+P0183,Pedro,Davis,1962-04-04,61,M,F009,D008,Chronic Kidney Disease,2020-08-30,Private,Sulfa
+P0184,Elena,Moore,1966-05-16,57,F,F003,D014,Hypothyroidism,2020-08-28,Medicare Advantage,Sulfa
+P0185,Barbara,Jones,1949-10-24,74,F,F006,D026,COPD,2022-07-20,Dual Eligible,Sulfa
+P0186,Karen,Jackson,1979-04-11,44,M,F014,D037,Alzheimer's,2020-06-16,Dual Eligible,Aspirin
+P0187,Miguel,Brown,1937-01-03,87,M,F011,D035,Anxiety,2022-11-01,Medicaid,Codeine
+P0188,Richard,Moore,1944-10-05,79,F,F010,D008,Type 2 Diabetes,2021-02-24,Dual Eligible,Aspirin
+P0189,Thomas,Johnson,1975-10-15,48,F,F017,D005,COPD,2022-11-17,Private,Aspirin
+P0190,Ana,Thomas,1935-03-07,88,F,F007,D033,Hypothyroidism,2020-02-14,Private,Sulfa
+P0191,Miguel,Williams,1949-07-20,74,M,F014,D005,Osteoporosis,2021-12-06,Medicare,Codeine
+P0192,Karen,Johnson,1936-03-11,87,F,F011,D008,Osteoporosis,2021-01-03,Medicaid,NKDA
+P0193,Joseph,Thomas,1963-08-06,60,F,F011,D037,Osteoporosis,2020-06-13,Dual Eligible,Penicillin
+P0194,Linda,Garcia,1961-03-14,62,F,F002,D034,Anxiety,2020-09-17,Medicaid,NKDA
+P0195,Susan,Thomas,1932-01-15,92,F,F015,D014,Anxiety,2022-02-15,Medicaid,Penicillin
+P0196,Michael,Rodriguez,1961-01-20,62,M,F004,D032,Hypothyroidism,2020-08-19,Medicare,NKDA
+P0197,Barbara,Martinez,1931-05-28,92,M,F010,D032,Type 2 Diabetes,2020-03-09,Private,Codeine
+P0198,Barbara,Harris,1934-05-15,89,M,F007,D039,Osteoporosis,2022-06-17,Medicaid,Codeine
+P0199,Michael,Moore,1935-01-24,88,F,F006,D006,Alzheimer's,2023-03-25,Medicare Advantage,Codeine
+P0200,Barbara,Hernandez,1958-10-08,65,M,F007,D033,Chronic Kidney Disease,2022-12-03,Medicaid,Aspirin
+P0201,Maria,Jackson,1954-09-08,69,M,F016,D023,Chronic Kidney Disease,2022-05-24,Dual Eligible,Aspirin
+P0202,Luis,Thompson,1960-11-24,63,F,F004,D002,Anxiety,2021-10-14,Private,Aspirin
+P0203,Joseph,Garcia,1956-11-26,67,F,F007,D021,Alzheimer's,2021-04-06,Medicare Advantage,NKDA
+P0204,Maria,Jackson,1971-07-17,52,F,F012,D003,Osteoporosis,2023-02-15,Dual Eligible,Penicillin
+P0205,David,Martinez,1951-10-15,72,F,F002,D029,Chronic Kidney Disease,2020-06-10,Private,NKDA
+P0206,Ana,Harris,1938-04-18,85,M,F018,D037,Hypertension,2021-07-03,Private,NKDA
+P0207,William,Martin,1936-07-12,87,M,F011,D008,Depression,2021-03-03,Medicare Advantage,Sulfa
+P0208,William,Harris,1949-01-01,75,M,F006,D001,Hypothyroidism,2022-09-07,Medicaid,NKDA
+P0209,Joseph,Davis,1948-05-07,75,F,F005,D036,Heart Failure,2022-02-18,Private,Codeine
+P0210,David,Gonzalez,1957-09-02,66,F,F010,D013,Depression,2020-07-20,Private,NKDA
+P0211,Jessica,Lopez,1948-03-23,75,F,F010,D013,Hypertension,2023-02-26,Medicaid,NKDA
+P0212,David,Jackson,1931-06-16,92,F,F005,D015,Heart Failure,2020-11-08,Medicaid,Sulfa
+P0213,Miguel,Davis,1964-01-29,59,F,F017,D011,Anxiety,2021-11-22,Medicare Advantage,NKDA
+P0214,Thomas,Garcia,1974-01-05,50,F,F007,D031,COPD,2020-10-13,Dual Eligible,Aspirin
+P0215,Luis,Johnson,1978-08-21,45,M,F012,D003,Type 2 Diabetes,2020-04-09,Medicare,Aspirin
+P0216,Robert,White,1950-10-06,73,M,F013,D008,Hypertension,2021-03-23,Dual Eligible,Aspirin
+P0217,Sofia,Perez,1935-06-04,88,F,F004,D031,Chronic Kidney Disease,2022-09-26,Medicare,NKDA
+P0218,Sarah,Smith,1979-06-29,44,M,F006,D026,Anxiety,2021-07-16,Dual Eligible,Sulfa
+P0219,Pedro,Thompson,1975-01-21,48,F,F015,D014,COPD,2020-08-07,Medicare,Codeine
+P0220,William,Lee,1951-08-15,72,F,F009,D004,Atrial Fibrillation,2021-07-01,Private,NKDA
+P0221,Thomas,Martin,1966-06-05,57,M,F009,D008,Hypothyroidism,2021-04-07,Medicare Advantage,NKDA
+P0222,Robert,Wilson,1932-11-04,91,F,F018,D019,Osteoporosis,2023-02-05,Private,NKDA
+P0223,Robert,Taylor,1945-05-17,78,F,F017,D003,Chronic Kidney Disease,2021-11-09,Dual Eligible,NKDA
+P0224,Maria,Davis,1977-05-20,46,M,F007,D006,Hypothyroidism,2023-03-06,Private,Sulfa
+P0225,Elena,Rodriguez,1936-09-02,87,M,F013,D001,COPD,2021-10-06,Medicare,Penicillin
+P0226,Robert,Hernandez,1965-09-25,58,M,F017,D006,Parkinson's,2021-05-07,Dual Eligible,NKDA
+P0227,Richard,Wilson,1978-07-01,45,M,F007,D031,Hypothyroidism,2020-06-09,Dual Eligible,NKDA
+P0228,Linda,Anderson,1934-10-26,89,M,F004,D031,Type 2 Diabetes,2021-11-28,Dual Eligible,NKDA
+P0229,James,Perez,1959-04-13,64,F,F010,D032,Depression,2022-10-01,Medicaid,Sulfa
+P0230,Patricia,Thompson,1968-09-28,55,F,F017,D018,Type 2 Diabetes,2021-08-27,Medicaid,NKDA
+P0231,David,Jones,1937-05-12,86,F,F003,D013,Hypothyroidism,2020-11-11,Private,Sulfa
+P0232,Robert,Smith,1939-07-24,84,F,F013,D022,Depression,2022-01-07,Medicare Advantage,NKDA
+P0233,Patricia,Anderson,1937-10-31,86,F,F005,D015,Anxiety,2023-02-10,Dual Eligible,Aspirin
+P0234,Robert,Gonzalez,1932-05-10,91,M,F012,D002,Parkinson's,2021-10-26,Private,NKDA
+P0235,Joseph,Williams,1967-02-15,56,M,F013,D019,Parkinson's,2022-12-03,Medicaid,NKDA
+P0236,Michael,Rodriguez,1945-03-17,78,F,F011,D037,Heart Failure,2022-10-06,Medicaid,NKDA
+P0237,David,Anderson,1968-12-30,55,F,F005,D015,Depression,2020-06-06,Medicare Advantage,Sulfa
+P0238,Sofia,Lee,1974-06-25,49,M,F013,D009,Depression,2020-08-07,Medicaid,Sulfa
+P0239,Richard,Lee,1965-07-02,58,F,F018,D019,Atrial Fibrillation,2022-06-20,Medicare Advantage,Aspirin
+P0240,Susan,Lopez,1942-03-19,81,M,F005,D036,Depression,2021-10-05,Medicaid,Aspirin
+P0241,Carmen,White,1956-02-24,67,F,F018,D037,Parkinson's,2021-05-11,Medicare Advantage,Aspirin
+P0242,Jessica,Brown,1965-04-02,58,M,F012,D031,Parkinson's,2023-01-22,Medicaid,NKDA
+P0243,Carmen,Thomas,1932-05-31,91,M,F006,D026,Depression,2021-08-19,Medicare,NKDA
+P0244,Michael,Perez,1974-10-18,49,F,F008,D019,Alzheimer's,2021-06-01,Medicaid,NKDA
+P0245,Robert,Thomas,1963-10-28,60,F,F002,D029,Parkinson's,2022-03-31,Dual Eligible,Codeine
+P0246,Maria,Gonzalez,1978-10-10,45,M,F010,D032,Type 2 Diabetes,2021-05-23,Medicare Advantage,Penicillin
+P0247,Miguel,Perez,1933-12-22,90,F,F012,D036,Atrial Fibrillation,2022-05-31,Medicare,NKDA
+P0248,Barbara,Moore,1953-03-19,70,M,F014,D010,Depression,2022-02-05,Private,Aspirin
+P0249,Michael,Gonzalez,1974-11-25,49,M,F008,D023,Depression,2020-08-02,Medicare Advantage,Aspirin
+P0250,Carmen,Jones,1940-05-31,83,F,F012,D002,Heart Failure,2021-12-03,Private,NKDA
+P0251,Karen,Gonzalez,1976-10-01,47,F,F007,D021,Type 2 Diabetes,2022-06-16,Private,Sulfa
+P0252,Maria,White,1956-12-09,67,M,F017,D005,Hypertension,2021-12-03,Medicare,NKDA
+P0253,Carlos,Garcia,1951-11-19,72,M,F008,D002,Atrial Fibrillation,2023-02-20,Private,Aspirin
+P0254,Luis,Garcia,1966-05-04,57,M,F006,D006,Chronic Kidney Disease,2022-06-04,Private,NKDA
+P0255,Thomas,Martin,1947-09-14,76,F,F007,D039,Osteoporosis,2020-01-10,Medicaid,Penicillin
+P0256,Miguel,Brown,1935-08-13,88,M,F018,D037,Atrial Fibrillation,2021-10-29,Medicaid,Aspirin
+P0257,Elena,Taylor,1953-07-15,70,F,F002,D004,Parkinson's,2022-03-06,Dual Eligible,Aspirin
+P0258,Jessica,Gonzalez,1940-04-01,83,F,F016,D038,Parkinson's,2020-12-19,Medicare Advantage,Codeine
+P0259,Richard,Brown,1942-01-07,82,M,F001,D015,Heart Failure,2020-08-27,Medicaid,Sulfa
+P0260,Joseph,Anderson,1975-10-30,48,M,F013,D008,Parkinson's,2022-02-24,Private,Penicillin
+P0261,Pedro,Perez,1978-03-18,45,M,F017,D021,Anxiety,2020-12-07,Private,Sulfa
+P0262,Richard,Thomas,1946-10-14,77,M,F017,D006,Atrial Fibrillation,2020-01-20,Private,Penicillin
+P0263,Ana,Moore,1964-06-12,59,F,F005,D015,Osteoporosis,2022-10-04,Private,NKDA
+P0264,Patricia,Williams,1973-11-04,50,M,F008,D019,Alzheimer's,2021-08-21,Medicare,Sulfa
+P0265,Susan,Garcia,1978-03-26,45,F,F017,D011,Parkinson's,2022-10-11,Dual Eligible,Codeine
+P0266,David,Jackson,1940-03-31,83,F,F015,D014,Anxiety,2020-03-26,Private,Codeine
+P0267,Linda,Harris,1968-02-22,55,M,F001,D028,Heart Failure,2020-03-07,Private,Sulfa
+P0268,Thomas,Brown,1937-10-21,86,M,F015,D018,Alzheimer's,2021-12-19,Dual Eligible,NKDA
+P0269,Sofia,Jones,1944-11-21,79,M,F010,D032,Alzheimer's,2020-05-01,Dual Eligible,Sulfa
+P0270,Sofia,Jackson,1955-03-21,68,M,F018,D040,Atrial Fibrillation,2021-08-22,Medicare Advantage,Codeine
+P0271,Elena,Brown,1976-02-25,47,M,F015,D018,Osteoporosis,2020-05-01,Medicare Advantage,NKDA
+P0272,Pedro,Jones,1941-05-20,82,M,F008,D023,COPD,2021-10-21,Medicaid,NKDA
+P0273,Michael,Martin,1973-11-29,50,F,F001,D038,Chronic Kidney Disease,2022-04-28,Private,Aspirin
+P0274,Joseph,Moore,1938-05-09,85,F,F013,D003,Hypothyroidism,2022-01-25,Private,Aspirin
+P0275,Carmen,Williams,1930-03-23,93,F,F007,D030,Chronic Kidney Disease,2022-01-03,Medicare,NKDA
+P0276,William,Anderson,1965-09-06,58,M,F008,D020,Depression,2021-07-03,Medicare Advantage,NKDA
+P0277,Ana,Martin,1960-04-20,63,M,F012,D031,Parkinson's,2022-09-20,Medicare Advantage,NKDA
+P0278,Maria,Brown,1934-05-06,89,F,F003,D035,Hypertension,2020-09-11,Medicaid,Aspirin
+P0279,Sarah,Martinez,1930-01-23,94,M,F015,D026,Chronic Kidney Disease,2021-09-10,Medicaid,NKDA
+P0280,Luis,Gonzalez,1938-05-17,85,F,F005,D021,Type 2 Diabetes,2022-01-31,Medicaid,NKDA
+P0281,Carmen,White,1957-05-29,66,M,F010,D032,Osteoporosis,2020-07-05,Medicare,NKDA
+P0282,Robert,Jones,1972-10-11,51,M,F014,D018,Anxiety,2022-06-30,Medicare,NKDA
+P0283,Sarah,White,1940-10-26,83,M,F012,D031,Depression,2020-05-25,Medicaid,Aspirin
+P0284,Linda,Lopez,1939-03-11,84,F,F006,D001,Heart Failure,2020-10-07,Private,NKDA
+P0285,Luis,Thompson,1941-12-11,82,M,F003,D035,Type 2 Diabetes,2022-12-22,Dual Eligible,NKDA
+P0286,Thomas,Gonzalez,1944-09-21,79,M,F008,D020,Chronic Kidney Disease,2020-11-06,Private,Codeine
+P0287,Robert,Brown,1949-06-28,74,M,F011,D038,Type 2 Diabetes,2022-02-25,Medicare Advantage,Aspirin
+P0288,Barbara,Rodriguez,1942-07-18,81,M,F005,D021,Alzheimer's,2023-02-07,Dual Eligible,Codeine
+P0289,Pedro,Smith,1955-07-25,68,F,F007,D039,Alzheimer's,2022-11-26,Dual Eligible,Codeine
+P0290,Susan,Perez,1965-02-22,58,M,F004,D005,Alzheimer's,2022-10-10,Private,NKDA
+P0291,Luis,Lee,1974-10-27,49,M,F012,D003,Anxiety,2020-01-25,Medicare Advantage,Sulfa
+P0292,Miguel,Anderson,1964-09-14,59,F,F015,D017,Anxiety,2020-12-19,Private,NKDA
+P0293,Miguel,Williams,1931-07-01,92,M,F012,D002,Heart Failure,2021-03-17,Medicare,NKDA
+P0294,Susan,Perez,1975-06-14,48,F,F007,D031,Osteoporosis,2022-04-03,Medicare,NKDA
+P0295,Sofia,Jones,1978-03-27,45,F,F005,D036,Type 2 Diabetes,2021-09-26,Medicare,Codeine
+P0296,Ana,Lopez,1943-12-10,80,F,F013,D009,Parkinson's,2020-05-15,Medicare Advantage,NKDA
+P0297,Maria,Davis,1951-05-30,72,M,F015,D026,Osteoporosis,2020-08-25,Private,Codeine
+P0298,Elena,Harris,1957-09-30,66,M,F001,D006,Type 2 Diabetes,2020-01-26,Medicaid,NKDA
+P0299,Karen,Gonzalez,1944-09-12,79,F,F005,D015,COPD,2022-01-31,Medicaid,NKDA
+P0300,James,Lopez,1940-08-04,83,F,F009,D008,Heart Failure,2022-12-08,Medicare,Sulfa

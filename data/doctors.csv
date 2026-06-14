@@ -1,0 +1,41 @@
+doctor_id,first_name,last_name,specialty,npi,phone,email
+D001,Miguel,White,Pulmonology,7439149233,(757) 858-8517,dr1@floridahealth.com
+D002,Michael,Rodriguez,Geriatrics,7805745017,(764) 797-7543,dr2@floridahealth.com
+D003,Jessica,Davis,Geriatrics,7483366056,(351) 973-1771,dr3@floridahealth.com
+D004,Linda,Jones,Geriatrics,5567816720,(500) 810-8668,dr4@floridahealth.com
+D005,Carlos,Rodriguez,Internal Medicine,8519962896,(698) 856-6573,dr5@floridahealth.com
+D006,Linda,Hernandez,Endocrinology,5974249674,(306) 939-5315,dr6@floridahealth.com
+D007,Carlos,Garcia,Family Medicine,3615507143,(383) 582-3646,dr7@floridahealth.com
+D008,Ana,Moore,Internal Medicine,7867414708,(555) 219-2832,dr8@floridahealth.com
+D009,Jessica,Hernandez,Cardiology,1248786714,(754) 780-2290,dr9@floridahealth.com
+D010,Robert,Harris,Psychiatry,4504793184,(805) 978-9727,dr10@floridahealth.com
+D011,Michael,Jones,Psychiatry,6004182187,(575) 821-7932,dr11@floridahealth.com
+D012,William,Jackson,Cardiology,8357059814,(509) 887-7118,dr12@floridahealth.com
+D013,Thomas,Moore,Psychiatry,1519709079,(420) 265-6539,dr13@floridahealth.com
+D014,James,Martin,Cardiology,3527331058,(308) 272-1964,dr14@floridahealth.com
+D015,Barbara,Williams,Internal Medicine,8987073217,(341) 726-4899,dr15@floridahealth.com
+D016,David,Thompson,Psychiatry,3030106617,(706) 684-7669,dr16@floridahealth.com
+D017,William,Brown,Family Medicine,8125276666,(486) 633-7735,dr17@floridahealth.com
+D018,Thomas,Harris,Internal Medicine,1422701550,(511) 945-6559,dr18@floridahealth.com
+D019,Linda,Davis,Cardiology,2926780541,(521) 387-5563,dr19@floridahealth.com
+D020,Thomas,Davis,Family Medicine,3363629219,(330) 867-9856,dr20@floridahealth.com
+D021,James,Williams,Cardiology,6009268066,(553) 692-4502,dr21@floridahealth.com
+D022,Joseph,Johnson,Geriatrics,2627677155,(809) 599-5345,dr22@floridahealth.com
+D023,Thomas,Hernandez,Endocrinology,3090237817,(402) 503-4566,dr23@floridahealth.com
+D024,Maria,Martin,Internal Medicine,8507497883,(334) 251-8811,dr24@floridahealth.com
+D025,Carlos,Moore,Geriatrics,3181106786,(740) 390-2122,dr25@floridahealth.com
+D026,Sofia,Williams,Cardiology,2734202799,(787) 783-5033,dr26@floridahealth.com
+D027,Miguel,Lee,Internal Medicine,3660223333,(519) 873-9565,dr27@floridahealth.com
+D028,Richard,Rodriguez,Cardiology,2349409434,(440) 605-3144,dr28@floridahealth.com
+D029,Elena,Perez,Neurology,7258731893,(780) 969-2188,dr29@floridahealth.com
+D030,James,Thomas,Family Medicine,9904586976,(414) 718-5345,dr30@floridahealth.com
+D031,Michael,Gonzalez,Family Medicine,4776436931,(494) 491-3584,dr31@floridahealth.com
+D032,Thomas,Jackson,Neurology,9623534576,(723) 767-5905,dr32@floridahealth.com
+D033,Elena,Brown,Geriatrics,2135872495,(760) 309-3546,dr33@floridahealth.com
+D034,David,Hernandez,Cardiology,8377088167,(409) 903-5325,dr34@floridahealth.com
+D035,Carlos,Taylor,Neurology,4633987776,(352) 849-7939,dr35@floridahealth.com
+D036,David,Johnson,Internal Medicine,9503167458,(387) 959-8239,dr36@floridahealth.com
+D037,Ana,White,Endocrinology,3409076656,(362) 277-3442,dr37@floridahealth.com
+D038,Ana,Johnson,Pulmonology,5931025271,(370) 242-6050,dr38@floridahealth.com
+D039,Jessica,Johnson,Pulmonology,5736462531,(704) 773-7658,dr39@floridahealth.com
+D040,Sofia,Harris,Geriatrics,2770791023,(396) 954-6442,dr40@floridahealth.com
